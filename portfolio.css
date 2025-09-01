@@ -1,0 +1,220 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f0f0;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-bottom: 50px;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin: 0;
+    float: left;
+    padding-bottom: 15px;
+}
+
+nav ul {
+    float: right;
+    margin-bottom: 20px;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 50px;
+    margin-bottom: 30px;
+
+}
+
+nav ul li a {
+    color: #DADBDD;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 20px;
+    margin: 25px;
+    margin-bottom: 20px;
+}
+
+nav ul li a:hover {
+    color: #7faddb;
+}
+
+.hero {
+    background-image: url('guidence-image.jpeg');
+    background-size: cover;
+    background-repeat:   no-repeat;
+    background-position: center ;
+    height:630px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #171717;
+}
+
+.projects {
+    background-color: #fff;
+    padding: 40px 0;
+    height: 600px;
+}
+.pro{
+    height: 350px;
+    width: 300px;
+    /* border:2px solid blue; */
+    color: rgb(54, 37, 37);
+    box-shadow: 5px 5px 5px 5px rgb(196, 104, 104);
+}
+.in-div1{
+    height:50px;
+    color: red;
+    text-align: center;
+    font-family:cursive, 'Times New Roman', Times, serif, 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 2px solid rgb(52, 93, 158);
+    border-left: none;
+    border-top: none;
+    border-right: none;
+    padding-top: 10px;
+    background-color: rgb(221, 190, 150);
+    font-size: large;
+    
+}
+.in-div2{
+    text-align: left;
+    padding-top:50px ;
+    padding-left: 5px;
+
+}
+
+.projects .project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.projects .project-card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.about {
+    background-color: #f9f9f9;
+    padding: 40px 0;
+    height: 500px;
+}
+
+.contact {
+    padding: 40px 0;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact button:hover {
+    background-color: #555;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position:relative;
+    width: 100%;
+    bottom: 0;
+}
+.container h1:hover{
+    color: #a6ece9;
+}
+.hero .container:hover{
+    font-size: 1.5rem;
+    transition:linear 1.5s;
+}
+#guide{
+    color: #a3fefe;
+    font-size: 30px;
+}
+#med{
+    color: rgb(146, 146, 245);
+}
+#headers{
+
+    padding-left: 70px;
+    
+}
+#guide-image{
+    background-size: cover;
+}
+#nav-list{
+    margin-bottom: 40px;
+}
+#project-name{
+    color: rgb(27, 156, 105);
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+#about-name{
+    font-size: 35px;
+    color: rgb(152, 141, 124);
+}
+#contact-name{
+    font-size: 35px;
+    color: rgb(129, 51, 157);
+}
+#contact-para{
+    margin: 20px;
+    font-size: large;
+}
+#med-hover{
+    display: inline;
+    font-size: 35px;
+    color: rgb(41, 41, 174);
+}
+#guide-hover{
+    display: inline;
+    font-size: 35px;
+    color: #21c9c9;
+
+}
+
